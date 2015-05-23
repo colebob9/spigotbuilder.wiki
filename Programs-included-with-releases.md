@@ -1,3 +1,7 @@
+## Included:
 * wget
-* Portable Git
 * 7zip (command line)
+
+## Downloaded:
+* BuildTools
+* Portable Git
